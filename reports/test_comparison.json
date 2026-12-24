@@ -1,0 +1,83 @@
+{
+  "test_samples": 3080,
+  "baseline": {
+    "accuracy": 0.8876623376623377,
+    "macro_precision": 0.8931804691656865,
+    "macro_recall": 0.8876623376623376,
+    "macro_f1": 0.887946581215684,
+    "weighted_f1": 0.8879465812156841
+  },
+  "distilbert": {
+    "accuracy": 0.8983766233766234,
+    "macro_precision": 0.9079729354681023,
+    "macro_recall": 0.8983766233766235,
+    "macro_f1": 0.8972657989505703,
+    "weighted_f1": 0.8972657989505706,
+    "raw_ece": 0.1190177774298694,
+    "calibrated_ece": 0.015535459454570508,
+    "temperature": 0.7231152359034381
+  },
+  "num_errors_distilbert": 313,
+  "top_confused_pairs": [
+    {
+      "pair": "virtual_card_not_working -> getting_virtual_card",
+      "count": 19
+    },
+    {
+      "pair": "why_verify_identity -> verify_my_identity",
+      "count": 12
+    },
+    {
+      "pair": "declined_transfer -> declined_card_payment",
+      "count": 6
+    },
+    {
+      "pair": "virtual_card_not_working -> get_disposable_virtual_card",
+      "count": 6
+    },
+    {
+      "pair": "fiat_currency_support -> exchange_via_app",
+      "count": 5
+    },
+    {
+      "pair": "card_swallowed -> declined_cash_withdrawal",
+      "count": 5
+    },
+    {
+      "pair": "get_disposable_virtual_card -> getting_virtual_card",
+      "count": 5
+    },
+    {
+      "pair": "balance_not_updated_after_bank_transfer -> transfer_timing",
+      "count": 5
+    },
+    {
+      "pair": "card_arrival -> card_delivery_estimate",
+      "count": 4
+    },
+    {
+      "pair": "top_up_by_bank_transfer_charge -> transfer_fee_charged",
+      "count": 4
+    },
+    {
+      "pair": "card_payment_not_recognised -> compromised_card",
+      "count": 4
+    },
+    {
+      "pair": "pending_transfer -> transfer_timing",
+      "count": 4
+    },
+    {
+      "pair": "reverted_card_payment? -> declined_card_payment",
+      "count": 4
+    },
+    {
+      "pair": "beneficiary_not_allowed -> failed_transfer",
+      "count": 4
+    },
+    {
+      "pair": "transfer_into_account -> topping_up_by_card",
+      "count": 4
+    }
+  ]
+}

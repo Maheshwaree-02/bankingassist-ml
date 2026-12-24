@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Data & ML artifacts (large binaries / generated outputs)
+data/raw/
+data/processed/
+models/
+mlruns/
+mlartifacts/
+mlflow.db*
+reports/figures/
+reports/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.log
+.env
